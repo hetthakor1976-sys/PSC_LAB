@@ -1,3 +1,8 @@
+//MADE BY: HET THAKOR
+//ROLL NO:147
+//DIVISION:F
+//BATCH:F3
+//COLLEGE:DHARMESHSINH DESAI UNIVEERSITY
 #include <stdio.h>
 
 int sumDigits(int number) {
